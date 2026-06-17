@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: amazing-galois-42c99f4a47-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: amazing-galois-42c99f4a47
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
